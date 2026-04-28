@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #030B17;
+  color: #fff;
+  font-family: 'Roboto', 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+input::placeholder { color: #4B5563; }
+input:focus { border-color: #1F80E0 !important; }
+
+/* Movie card hover effect */
+.movie-card-hover:hover .movie-card-overlay { opacity: 1 !important; }
+.movie-card-hover { transition: transform 0.2s; }
+.movie-card-hover:hover { transform: scale(1.04); }
+
+/* Table row hover */
+tbody tr:hover { background: rgba(255,255,255,0.02); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.15); }
+
+/* Animate spin */
+.animate-spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
